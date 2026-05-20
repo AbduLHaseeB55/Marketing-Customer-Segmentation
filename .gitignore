@@ -2,3 +2,5 @@ __pycache__/
 .ipynb_checkpoints/
 *.pycenv/
 .venv/
+config.bat
+node_modules
